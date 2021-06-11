@@ -25,7 +25,6 @@ Welcome to the TIL wiki!
 ### 🐍 Python
 
 - [Jupyter notebook](python/jupyter.md)
-
 * [syntax\_notes](python/00_personal_notes.md)
 * [Python Virtual Environment](python/python_virtual_environment.md)
 * [Anaconda](python/00_들어가기전에.md)
@@ -34,7 +33,6 @@ Welcome to the TIL wiki!
 
 
 ### 🐱 Git
-
 * [Git basics](./)
   * [Git 101](git/git_basics/git_101.md)
   * [Branch](git/git_basics/branch.md)
@@ -43,30 +41,19 @@ Welcome to the TIL wiki!
   * [Woowabros Blog](git/우아한형제들.md)
   * [Pull Request](Git/pull_request.md)
 
-
-
 ### 1️⃣ HTML 2️⃣ CSS
-
 - [html 101](html,css/html_101.md)
 - [css 101](html,css/css_101.md)
 
-
-
 ### 3️⃣ JavaScript
-
 * [JS 101](javascript/js_101.md)
 * [Document Object Model](javascript/dom.md)
 * [ES \(ECMAscript\)](javascript/es.md)
 * [Ajax \(Asynchronous Javascript And XML\)](javascript/ajax.md)
 
-
-
 ### 🔫 Django
 
-
-
 ### 🗄 DB
-
 * [DB basics](db/db_basics.md)
 * [SQL]()
   * [데이터 모델링의 이해]()
@@ -77,111 +64,60 @@ Welcome to the TIL wiki!
     * [SQL 활용](https://pyohamen.gitbook.io/til/db/sql/sql/sql)
     * [SQL 고급 활용 및 튜닝](https://pyohamen.gitbook.io/til/db/sql/sql/sql-1)
 
-
-
 ### 🎨 Vue.js
-
 * [01\_Vue.js\_Intro](vue.js/01_vue.js_intro.md)
 
-
-
 ### 🔍 Data Science
-
 - [Statistics](data_science/통계학노트.md)
-
   - [모수와 추정량]()
-  - 
-
 - [Pandas, Numpy, Matplot](data_science/pandas.md)
-
 - [EDA(Exploratory Data Analysis)](data_science/01_데이터에서인사이트발견하기.md)
-
 - [Supervised Learning](data_science/의사결정나무및모형비교.md)
-
 - Unsupervised Learning
-
   - 군집분석
   - 텍스트분석
-
 - Deep Learning
-
   - DNN
   - CNN
   - RNN
   - Reinforcement Learning
-
-  
-
-  
-
   - [03_미래를예측하는데이터분석](data_science/03_미래를예측하는데이터분석.md)
   - [04_데이터분류모델](data_science/04_데이터분류모델.md)
   - [05_데이터분석종합예제](data_science/05_종합예제.md)
-
 - [데이터사이언스과정(응용)]()
-
   - [의사결정나무 및 모형비교](data_science/의사결정나무및모형비교.md)
-  - 
-
 - [Dacon]()
-
   - [퇴근시간버스승차인원예측](data_science/퇴근시간버스승차인원.md)
 
-
-
 ### ∞ Colab
-
 - [Colab 101](colab/colab_101.md)
 
-
-
 ### ☕️ Java
-
 - [java 101](java/java_101.md)
 
-
-
 ### 🐧 Linux
-
 * [Commands](linux/command.md)
 
-
-
 ### ☁️ AWS
-
 * [AWS 로 시작하는 클라우드 컴퓨팅](./)
   * [01 아마존 웹 서비스 Cloud 개요](AWS/beginning_cloud_computing_with_aws/01_cloud.md)
   * [02 AWS 주요 서비스 이해하기](AWS/beginning_cloud_computing_with_aws/02_aws.md)
 
-
-
 ### 🤵🏻 Jenkins
-
 - [Integration](/jenkins/jenkins연동.pdf)
 
-
-
 ### 💻 Programming
-
 * [Programming 용어사전](programming/cs_.md)
 * [Communication](programming/communication.md)
 
-
-
 ### 💡 Algorithm
-
 - [Notes](algorithm/aps/notes.md)
 - [Implementation]()
   - [DFS](algorithm/implementation/dfs.md)
-
   - [BFS](algorithm/implementation/bfs.md)
-
   - [Sort](algorithm/implementation/sort.md)
-
   - [Binary Search](algorithm/implementation/binary_search.md)
-
   - [Dynamic Programming](algorithm/implementation/dynamic_programming.md)
-
   - [Dijkstra](algorithm/implementation/dijkstra.md)
 - [Data structure]()
   - [Stack](algorithm/data_structure/stack.md)
@@ -189,12 +125,8 @@ Welcome to the TIL wiki!
   - [Graph](algorithm/data_structure/graph.md)
   - [Hash table](algorithm/data_structure/hash_table.md)
 
-
-
 ### 📝 APS
-
 > 어느 시점부터는 의미가 있는 문제만 업로드하고 있음..
-
 - [BOJ](https://www.acmicpc.net/)
   - [1339 - 단어수학](algorithm/boj/1339.md)
   - [3190 - 뱀](algorithm/boj/3190.md)
@@ -227,18 +159,7 @@ Welcome to the TIL wiki!
   - [거스름돈](algorithm/programmers/거스름돈.md)
   - [H-index](algorithm/programmers/H-index.md)
 
-
-
 ### 💥 TroubleShooting
-
 - [xcrun error occurred after macOS update](macOS_update.md)
-
-
 - [To check the system operating system in python](trouble/system.md)
-
 - [OSError, dlopen, Library not loaded](libomp.md)
-
-  
-
-  
-
