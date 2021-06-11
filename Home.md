@@ -3,7 +3,7 @@ Welcome to the TIL wiki!
 # Today I Learned 🧑🏻‍💻
 
 > Hi there 👋
-> This page is for "Recording what I've learned" 
+> This page is "Recording what I've learned" for my personal wiki
 
 > *We do not learn from experiences. We learn from [reflecting](reflecting.md) on experiences* - John Dewey
 
