@@ -23,7 +23,6 @@ Welcome to the TIL wiki!
 
 
 ### 🐍 Python
-
 - [Jupyter notebook](python/jupyter.md)
 * [syntax\_notes](python/00_personal_notes.md)
 * [Python Virtual Environment](python/python_virtual_environment.md)
