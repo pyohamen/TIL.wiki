@@ -11,25 +11,17 @@ Welcome to the TIL wiki!
 
 🔎 Especially, I'm focusing on Data-Science. 👉 [Repo](https://github.com/pyohamen/data-science)
 
-
-
 ## Table of Contents
-
 ### 🛠 IDE
-
 * [Pycharm](/ide/pycharm.md)
 * [VScode](ide/vscode.md)
 
-
-
 ### 🐍 Python
-- [Jupyter notebook](python/jupyter.md)
+* [Jupyter notebook](python/jupyter.md)
 * [syntax\_notes](python/00_personal_notes.md)
 * [Python Virtual Environment](python/python_virtual_environment.md)
 * [Anaconda](python/00_들어가기전에.md)
 * [requirements_package_management](python/requirements.md)
-
-
 
 ### 🐱 Git
 * [Git basics](./)
