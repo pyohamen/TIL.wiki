@@ -14,8 +14,6 @@ $ touch .gitignore
 
 ex\)
 
-- 
-
 * To ignore all files ending in `.log`
 
   ```text
