@@ -176,15 +176,10 @@ Hi there 👋 This page is "Today I Learned" wiki. Especially, I'm focusing on D
 - [Notes](https://github.com/pyohamen/TIL/wiki/Notes)
 - [Implementation]()
   - [DFS](https://github.com/pyohamen/TIL/wiki/DFS)
-
   - [BFS](algorithm/implementation/bfs.md)
-
   - [Sort](https://github.com/pyohamen/TIL/wiki/sort)
-
   - [Binary Search](https://github.com/pyohamen/TIL/wiki/Binary-Search)
-
   - [Dynamic Programming](https://github.com/pyohamen/TIL/wiki/Dynamic-Programming)
-
   - [Dijkstra](algorithm/implementation/dijkstra.md)
 - [Data structure]()
   - [Stack](https://github.com/pyohamen/TIL/wiki/Stack)
@@ -233,13 +228,6 @@ Hi there 👋 This page is "Today I Learned" wiki. Especially, I'm focusing on D
 ### 💥 TroubleShooting
 
 - [xcrun error occurred after macOS update](macOS_update.md)
-
-
 - [To check the system operating system in python](trouble/system.md)
-
 - [OSError, dlopen, Library not loaded](libomp.md)
-
-  
-
-  
 
