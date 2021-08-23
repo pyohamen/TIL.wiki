@@ -1,11 +1,9 @@
 # TIL 🧑🏻‍💻
 
-> Hi there 👋
-> This page is "Today I Learned" wiki 
+> *We do not learn from experiences. We learn from [reflecting](reflecting.md) on experiences* - John Dewey
 
-*We do not learn from experiences. We learn from [reflecting](reflecting.md) on experiences* - John Dewey
-
-🔎 Especially, I'm focusing on Data-Science. 👉 [Repo](https://github.com/pyohamen/data-science)
+Hi there 👋 This page is "Today I Learned" wiki
+Especially, I'm focusing on Data-Science. 👉 [Repo](https://github.com/pyohamen/data-science)
 
 
 
@@ -13,47 +11,46 @@
 
 ### 🛠 IDE
 
-* [Pycharm](/ide/pycharm.md)
-* [VScode](ide/vscode.md)
+* [Pycharm](https://github.com/pyohamen/TIL/wiki/Pycharm)
+* [VScode](https://github.com/pyohamen/TIL/wiki/VScode)
 
 
 
 ### 🐍 Python
 
-- [Jupyter notebook](python/jupyter.md)
-
-* [syntax\_notes](python/00_personal_notes.md)
-* [Python Virtual Environment](python/python_virtual_environment.md)
-* [Anaconda](python/00_들어가기전에.md)
-* [requirements_package_management](python/requirements.md)
+- [Jupyter notebook](https://github.com/pyohamen/TIL/wiki/Jupyter-notebook)
+- [syntax\_notes](https://github.com/pyohamen/TIL/wiki/Python-Syntax)
+- [Python Virtual Environment](https://github.com/pyohamen/TIL/wiki/Python-Virtual-Environment)
+- [Anaconda](https://github.com/pyohamen/TIL/wiki/Anaconda)
+- [requirements_package_management](https://github.com/pyohamen/TIL/wiki/requirements-package-management)
 
 
 
 ### 🐱 Git
 
 * [Git basics](./)
-  * [Git 101](git/git_basics/git_101.md)
-  * [Branch](git/git_basics/branch.md)
-  * [Git ignore](git/git_basics/git_ignore.md)
+  * [Git 101](https://github.com/pyohamen/TIL/wiki/Git-101)
+  * [Branch](https://github.com/pyohamen/TIL/wiki/Git-branch)
+  * [Git ignore](https://github.com/pyohamen/TIL/wiki/Git-ignore)
 * [Git-flow]()
-  * [Woowabros Blog](git/우아한형제들.md)
-  * [Pull Request](Git/pull_request.md)
+  * [우아한형제들 Git-flow](https://github.com/pyohamen/TIL/wiki/%EC%9A%B0%EC%95%84%ED%95%9C%ED%98%95%EC%A0%9C%EB%93%A4-Git-flow)
+  * [Pull Request](https://github.com/pyohamen/TIL/wiki/Pull-Request)
 
 
 
 ### 1️⃣ HTML 2️⃣ CSS
 
-- [html 101](html,css/html_101.md)
-- [css 101](html,css/css_101.md)
+- [html 101](https://github.com/pyohamen/TIL/wiki/HTML-101)
+- [css 101](https://github.com/pyohamen/TIL/wiki/CSS-101)
 
 
 
 ### 3️⃣ JavaScript
 
-* [JS 101](javascript/js_101.md)
-* [Document Object Model](javascript/dom.md)
-* [ES \(ECMAscript\)](javascript/es.md)
-* [Ajax \(Asynchronous Javascript And XML\)](javascript/ajax.md)
+* [JS 101](https://github.com/pyohamen/TIL/wiki/Java-Script-101)
+* [Document Object Model](https://github.com/pyohamen/TIL/wiki/DOM)
+* [ES \(ECMAscript\)](https://github.com/pyohamen/TIL/wiki/ECMAscript)
+* [Ajax \(Asynchronous Javascript And XML\)](https://github.com/pyohamen/TIL/wiki/Ajax-(Asynchronous-Javascript-And-XML))
 
 
 
@@ -63,83 +60,90 @@
 
 ### 🗄 DB
 
-* [DB basics](db/db_basics.md)
-* [SQL]()
-  * [데이터 모델링의 이해]()
-    * [데이터 모델링의 이해](https://pyohamen.gitbook.io/til/db/sql/undefined/undefined-1)
-    * [데이터 모델과 성능](https://pyohamen.gitbook.io/til/db/sql/undefined/undefined)
-  * [SQL 기본 및 활용]()
-    * [SQL 기본](https://pyohamen.gitbook.io/til/db/sql/sql/sql-2)
-    * [SQL 활용](https://pyohamen.gitbook.io/til/db/sql/sql/sql)
-    * [SQL 고급 활용 및 튜닝](https://pyohamen.gitbook.io/til/db/sql/sql/sql-1)
+* [DB 101](https://github.com/pyohamen/TIL/wiki/DB-basics)
+
+
+
+### 📝 SQLD
+
+- 데이터모델링
+  - [데이터 모델링의 이해](https://github.com/pyohamen/TIL/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EC%9D%98-%EC%9D%B4%ED%95%B4)
+  - [엔터티](https://github.com/pyohamen/TIL/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EC%9D%98-%EC%9D%B4%ED%95%B4)
+  - [관계](https://github.com/pyohamen/TIL/wiki/%EA%B4%80%EA%B3%84)
+  - [식별자](https://github.com/pyohamen/TIL/wiki/%EC%8B%9D%EB%B3%84%EC%9E%90)
+  - [속성](https://github.com/pyohamen/TIL/wiki/%EC%86%8D%EC%84%B1)
+
+* 데이터 모델과 성능
+  * [반정규화와 성능](https://github.com/pyohamen/TIL/wiki/%EB%B0%98%EC%A0%95%EA%B7%9C%ED%99%94%EC%99%80-%EC%84%B1%EB%8A%A5)
+  * [성능데이터모델링의 개요](https://github.com/pyohamen/TIL/wiki/%EC%84%B1%EB%8A%A5%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81%EC%9D%98-%EA%B0%9C%EC%9A%94)
+  * [정규화와 성능](https://github.com/pyohamen/TIL/wiki/%EC%A0%95%EA%B7%9C%ED%99%94%EC%99%80-%EC%84%B1%EB%8A%A5)
+* SQL 기본
+  * [관계형데이터베이스의 개요](https://github.com/pyohamen/TIL/wiki/%EA%B4%80%EA%B3%84%ED%98%95%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EA%B0%9C%EC%9A%94)
+  * [DDL](https://github.com/pyohamen/TIL/wiki/DDL)
+  * [DML](https://github.com/pyohamen/TIL/wiki/DML)
+  * [TCL](https://github.com/pyohamen/TIL/wiki/TCL)
 
 
 
 ### 🎨 Vue.js
 
-* [01\_Vue.js\_Intro](vue.js/01_vue.js_intro.md)
+* [01\_Vue.js\_Intro](https://github.com/pyohamen/TIL/wiki/01_Vue.js_Intro)
 
 
 
 ### ∞ Colab
 
-- [Colab 101](colab/colab_101.md)
-
-
-
-### ☕️ Java
-
-- [java 101](java/java_101.md)
+- [Colab 101](https://github.com/pyohamen/TIL/wiki/Colab-101)
 
 
 
 ### 🐧 Linux
 
-* [Commands](linux/command.md)
+* [Commands](https://github.com/pyohamen/TIL/wiki/Linux-Commands)
 
 
 
 ### ☁️ AWS
 
 * [AWS 로 시작하는 클라우드 컴퓨팅](./)
-  * [01 아마존 웹 서비스 Cloud 개요](AWS/beginning_cloud_computing_with_aws/01_cloud.md)
-  * [02 AWS 주요 서비스 이해하기](AWS/beginning_cloud_computing_with_aws/02_aws.md)
+  * [01 아마존 웹 서비스 Cloud 개요](https://github.com/pyohamen/TIL/wiki/01-%EC%95%84%EB%A7%88%EC%A1%B4-%EC%9B%B9-%EC%84%9C%EB%B9%84%EC%8A%A4-Cloud-%EA%B0%9C%EC%9A%94)
+  * [02 AWS 주요 서비스 이해하기](https://github.com/pyohamen/TIL/wiki/02-AWS-%EC%A3%BC%EC%9A%94-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)
 
 
 
 ### 🤵🏻 Jenkins
 
-- [Integration](/jenkins/jenkins연동.pdf)
+- [Integration](https://github.com/pyohamen/TIL/blob/master/jenkins/jenkins%EC%97%B0%EB%8F%99.pdf)
 
 
 
 ### 💻 Programming
 
-* [Programming 용어사전](programming/cs_.md)
-* [Communication](programming/communication.md)
+* [Programming 용어사전](https://github.com/pyohamen/TIL/wiki/CS-%EC%9A%A9%EC%96%B4%EC%82%AC%EC%A0%84)
+* [Communication](https://github.com/pyohamen/TIL/wiki/%ED%86%B5%EC%8B%A0-%EC%9A%A9%EC%96%B4%EC%82%AC%EC%A0%84)
 
 
 
 ### 💡 Algorithm
 
-- [Notes](algorithm/aps/notes.md)
+- [Notes](https://github.com/pyohamen/TIL/wiki/Notes)
 - [Implementation]()
-  - [DFS](algorithm/implementation/dfs.md)
+  - [DFS](https://github.com/pyohamen/TIL/wiki/DFS)
 
   - [BFS](algorithm/implementation/bfs.md)
 
-  - [Sort](algorithm/implementation/sort.md)
+  - [Sort](https://github.com/pyohamen/TIL/wiki/sort)
 
-  - [Binary Search](algorithm/implementation/binary_search.md)
+  - [Binary Search](https://github.com/pyohamen/TIL/wiki/Binary-Search)
 
-  - [Dynamic Programming](algorithm/implementation/dynamic_programming.md)
+  - [Dynamic Programming](https://github.com/pyohamen/TIL/wiki/Dynamic-Programming)
 
   - [Dijkstra](algorithm/implementation/dijkstra.md)
 - [Data structure]()
-  - [Stack](algorithm/data_structure/stack.md)
-  - [Queue](algorithm/data_structure/queue.md)
-  - [Graph](algorithm/data_structure/graph.md)
-  - [Hash table](algorithm/data_structure/hash_table.md)
+  - [Stack](https://github.com/pyohamen/TIL/wiki/Stack)
+  - [Queue](https://github.com/pyohamen/TIL/wiki/queue)
+  - [Graph](https://github.com/pyohamen/TIL/wiki/Graph)
+  - [Hash table](https://github.com/pyohamen/TIL/wiki/Hash-table)
 
 
 
