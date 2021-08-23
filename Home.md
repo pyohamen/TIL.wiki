@@ -12,19 +12,13 @@ Hi there 👋 This page is "Today I Learned" wiki. Especially, I'm focusing on D
 
 - [모수와 추정량(Parameter & Estimator)](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EB%AA%A8%EC%88%98%EC%99%80-%EC%B6%94%EC%A0%95%EB%9F%89)
 - [공분산 (Covariance)](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EA%B3%B5%EB%B6%84%EC%82%B0-(Covariance))
-- 자유도 (Degree of Freedom)
-- 상관계수 (Correlation)
-- 귀무가설과 p-value
 - [T-test](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/t-test)
 
 
 
 ### EDA (Exploratory Data Analysis)
 
-- EDA_101
 - [Pandas classes](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/Pandas-classes)
-- Numpy
-- Matplotlib
 
 
 
@@ -37,22 +31,6 @@ Hi there 👋 This page is "Today I Learned" wiki. Especially, I'm focusing on D
 - Random Forest
   - [What is Random Forest?](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/What-is-RandomForest%3F)
   - [Bagging; bootstrap aggregating](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/Bagging,-Boosting)
-
-
-
-### Unsupervised Learning
-
-- 군집분석
-- 텍스트분석
-
-
-
-### Deep Learning
-
-- DNN
-- CNN
-- RNN
-- 강화학습 (Reinforcement Learning)
 
 
 
@@ -113,18 +91,18 @@ Hi there 👋 This page is "Today I Learned" wiki. Especially, I'm focusing on D
 
 ### 📝 SQLD
 
-- 데이터모델링
+- [데이터모델링]()
   - [데이터 모델링의 이해](https://github.com/pyohamen/TIL/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EC%9D%98-%EC%9D%B4%ED%95%B4)
   - [엔터티](https://github.com/pyohamen/TIL/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EC%9D%98-%EC%9D%B4%ED%95%B4)
   - [관계](https://github.com/pyohamen/TIL/wiki/%EA%B4%80%EA%B3%84)
   - [식별자](https://github.com/pyohamen/TIL/wiki/%EC%8B%9D%EB%B3%84%EC%9E%90)
   - [속성](https://github.com/pyohamen/TIL/wiki/%EC%86%8D%EC%84%B1)
 
-* 데이터 모델과 성능
+* [데이터 모델과 성능]()
   * [반정규화와 성능](https://github.com/pyohamen/TIL/wiki/%EB%B0%98%EC%A0%95%EA%B7%9C%ED%99%94%EC%99%80-%EC%84%B1%EB%8A%A5)
   * [성능데이터모델링의 개요](https://github.com/pyohamen/TIL/wiki/%EC%84%B1%EB%8A%A5%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81%EC%9D%98-%EA%B0%9C%EC%9A%94)
   * [정규화와 성능](https://github.com/pyohamen/TIL/wiki/%EC%A0%95%EA%B7%9C%ED%99%94%EC%99%80-%EC%84%B1%EB%8A%A5)
-* SQL 기본
+* [SQL 기본]()
   * [관계형데이터베이스의 개요](https://github.com/pyohamen/TIL/wiki/%EA%B4%80%EA%B3%84%ED%98%95%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EA%B0%9C%EC%9A%94)
   * [DDL](https://github.com/pyohamen/TIL/wiki/DDL)
   * [DML](https://github.com/pyohamen/TIL/wiki/DML)
