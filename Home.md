@@ -2,12 +2,59 @@
 
 > *We do not learn from experiences. We learn from [reflecting](reflecting.md) on experiences* - John Dewey
 
-Hi there 👋 This page is "Today I Learned" wiki
-Especially, I'm focusing on Data-Science. 👉 [Repo](https://github.com/pyohamen/data-science)
+Hi there 👋 This page is "Today I Learned" wiki. Especially, I'm focusing on Data-Science. 👉 [Repo](https://github.com/pyohamen/data-science)
 
 
 
 ## Table of Contents
+
+### Statistics
+
+- [모수와 추정량(Parameter & Estimator)](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EB%AA%A8%EC%88%98%EC%99%80-%EC%B6%94%EC%A0%95%EB%9F%89)
+- [공분산 (Covariance)](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EA%B3%B5%EB%B6%84%EC%82%B0-(Covariance))
+- 자유도 (Degree of Freedom)
+- 상관계수 (Correlation)
+- 귀무가설과 p-value
+- [T-test](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/t-test)
+
+
+
+### EDA (Exploratory Data Analysis)
+
+- EDA_101
+- [Pandas classes](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/Pandas-classes)
+- Numpy
+- Matplotlib
+
+
+
+### Supervised Learning
+
+- Decision Tree
+  - [What is Decision Tree?](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/what-is-decision-tree%3F)
+  - [Impurity, Goodness of split](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EB%B6%88%EC%88%9C%EB%8F%84,-%ED%96%A5%EC%83%81%EB%8F%84)
+  - [Hyperparameters tuning](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/Hyperparameters-tuning)
+- Random Forest
+  - [What is Random Forest?](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/What-is-RandomForest%3F)
+  - [Bagging; bootstrap aggregating](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/Bagging,-Boosting)
+
+
+
+### Unsupervised Learning
+
+- 군집분석
+- 텍스트분석
+
+
+
+### Deep Learning
+
+- DNN
+- CNN
+- RNN
+- 강화학습 (Reinforcement Learning)
+
+
 
 ### 🛠 IDE
 
