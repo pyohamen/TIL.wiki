@@ -1,6 +1,6 @@
 # TIL 🧑🏻‍💻
 
-> *We do not learn from experiences. We learn from [reflecting](reflecting.md) on experiences* - John Dewey
+> *We do not learn from experiences. We learn from [reflecting](https://github.com/pyohamen/TIL/wiki/Reflecting) on experiences* - John Dewey
 
 Hi there 👋 This page is "Today I Learned" wiki. Especially, I'm focusing on Data-Science. 👉 [Repo](https://github.com/pyohamen/data-science)
 
