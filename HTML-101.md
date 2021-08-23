@@ -10,7 +10,7 @@
 
 - Tag 는 주기능뿐만 아니라 검색엔진에서, web 의 본질적인 정보라는 측면에서도 의미를 같는다.
 
-![](../images/taglist.png)
+![](https://blog.kakaocdn.net/dn/br2g3P/btqu7nGvQcI/RsYqOKWT7FiU4zPiVZbEr0/img.png)
 
 
 
