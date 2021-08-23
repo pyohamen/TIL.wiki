@@ -1,7 +1,5 @@
 # Python Virtual Environment
 
-> Ref: [Chloe's TIL](https://chloe-codes1.gitbook.io/til/python/python_virtual_environment)
-
 ### Purpose of Python virtual environment
 
 * To create an isolated environment for different Python projects
