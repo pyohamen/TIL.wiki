@@ -210,4 +210,4 @@ Hi there 👋 This page is "Today I Learned" wiki. Especially, I'm focusing on D
 - [OSError, dlopen, Library not loaded](libomp.md)
 
 
-[오픽](https://github.com/pyohamen/TIL/wiki/Opic)
+### [오픽](https://github.com/pyohamen/TIL/wiki/Opic)
