@@ -209,3 +209,5 @@ Hi there 👋 This page is "Today I Learned" wiki. Especially, I'm focusing on D
 - [To check the system operating system in python](trouble/system.md)
 - [OSError, dlopen, Library not loaded](libomp.md)
 
+
+[오픽](https://github.com/pyohamen/TIL/wiki/Opic)
