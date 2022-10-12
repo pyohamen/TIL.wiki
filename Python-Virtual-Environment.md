@@ -43,7 +43,7 @@
      ```
 
    * ```text
-     # mac
+     # windows
      $ source .venv/Script/activate
      ```
 
